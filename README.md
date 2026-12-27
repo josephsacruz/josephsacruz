@@ -1,6 +1,6 @@
  🔭 No momento, estou interagindo <br>
-     com IAs... <br
- 🌱 No momento, estou 
+     com IAs... <br>
+ 🌱 No momento, estou <BR>
      aprendendo javascript do lado <br>
      do cliente... <br>
  👯 Estou buscando colaborar em <br>
