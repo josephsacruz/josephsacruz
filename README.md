@@ -7,10 +7,10 @@
      projetos opensource... <br>
  🤔 Se precisar de ajuda fixarei <br>
      um post no perfil pedindo... <br>
- 💬 Pergunte-me sobre javascript... br>
+ 💬 Pergunte-me sobre javascript... <br>
  📫 Como entrar em contato comigo:<br>
      2r6ncdbb0@mozmail.com ... <br>
- 😄 Pronomes: hi 'a be>
+ 😄 Pronomes: hi 'a <br>
  ⚡ Curiosidade: meu primeiro <br>
      projeto teve 100 linhas <br>
      de código ...
