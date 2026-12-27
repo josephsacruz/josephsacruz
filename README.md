@@ -1,5 +1,3 @@
-    Aqui estão algumas ideias <br>
-     para você começar: <br>
  🔭 No momento, estou interagindo <br>
      com IAs... <br
  🌱 No momento, estou 
