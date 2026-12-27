@@ -1,18 +1,18 @@
-    Aqui estão algumas ideias 
-     para você começar:
- 🔭 No momento, estou interagindo 
-     com IAs...
+    Aqui estão algumas ideias <br>
+     para você começar: br
+ 🔭 No momento, estou interagindo <br>
+     com IAs... <br
  🌱 No momento, estou 
-     aprendendo javascript do lado
-     do cliente...
- 👯 Estou buscando colaborar em
-     projetos opensource...
- 🤔 Se precisar de ajuda fixarei
-     um post no perfil pedindo...
- 💬 Pergunte-me sobre javascript...
+     aprendendo javascript do lado <br>
+     do cliente... <br>
+ 👯 Estou buscando colaborar em <br>
+     projetos opensource... <br>
+ 🤔 Se precisar de ajuda fixarei <br>
+     um post no perfil pedindo... <br>
+ 💬 Pergunte-me sobre javascript... br>
  📫 Como entrar em contato comigo:<br>
-     2r6ncdbb0@mozmail.com ...
- 😄 Pronomes: hi 'a
- ⚡ Curiosidade: meu primeiro
-     projeto teve 100 linhas
+     2r6ncdbb0@mozmail.com ... <br>
+ 😄 Pronomes: hi 'a be>
+ ⚡ Curiosidade: meu primeiro <br>
+     projeto teve 100 linhas <br>
      de código ...
