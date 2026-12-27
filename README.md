@@ -1,19 +1,18 @@
--    Aqui estão algumas ideias 
+    Aqui estão algumas ideias 
      para você começar:
-
-- 🔭 No momento, estou interagindo 
+ 🔭 No momento, estou interagindo 
      com IAs...
-- 🌱 No momento, estou 
+ 🌱 No momento, estou 
      aprendendo javascript do lado
      do cliente...
-- 👯 Estou buscando colaborar em
+ 👯 Estou buscando colaborar em
      projetos opensource...
-- 🤔 Se precisar de ajuda fixarei
+ 🤔 Se precisar de ajuda fixarei
      um post no perfil pedindo...
-- 💬 Pergunte-me sobre javascript...
-- 📫 Como entrar em contato comigo:<br>
+ 💬 Pergunte-me sobre javascript...
+ 📫 Como entrar em contato comigo:<br>
      2r6ncdbb0@mozmail.com ...
-- 😄 Pronomes: hi 'a
-- ⚡ Curiosidade: meu primeiro
+ 😄 Pronomes: hi 'a
+ ⚡ Curiosidade: meu primeiro
      projeto teve 100 linhas
      de código ...
