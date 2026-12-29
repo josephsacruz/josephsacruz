@@ -1,16 +1,5 @@
- 🔭 No momento, estou interagindo <br>
-     com IAs... <br>
- 🌱 No momento, estou <BR>
-     aprendendo javascript do lado <br>
-     do cliente... <br>
- 👯 Estou buscando colaborar em <br>
-     projetos opensource... <br>
- 🤔 Se precisar de ajuda fixarei <br>
-     um post no perfil pedindo... <br>
- 💬 Pergunte-me sobre javascript... <br>
- 📫 Como entrar em contato comigo:<br>
-     2r6ncdbb0@mozmail.com ... <br>
- 😄 Pronomes: hi 'a <br>
- ⚡ Curiosidade: meu primeiro <br>
-     projeto teve 100 linhas <br>
-     de código ...
+Olá, sou o Alexandre, um desenvolvedor JavaScript em formação, do Brasil. Transformo ideias em código rapidamente e estou aprendendo a planejar projetos, um passo de cada vez. Ainda não domino Node.js nem APIs REST, e não finjo que domino — esses são meus próximos passos, junto com o início dos estudos em Desenvolvimento de Sistemas em 2027.
+
+Fora do mundo da programação, adoro arte, desenho, jogos, ginástica rítmica e K-pop (especialmente NewJeans), além de histórias mágicas e coloridas, como *Cardcaptor Sakura* e *Star vs. the Forces of Evil*. Gosto de jogos do gênero MOBA, que apresentam personagens bem distintos e uma grande variedade de habilidades para colecionar.
+
+Minha mente é muito acelerada e sinto as coisas com grande intensidade. Estou construindo minha trajetória com calma, honestidade e segurança.
